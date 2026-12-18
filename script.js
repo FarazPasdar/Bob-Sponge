@@ -29,7 +29,13 @@ const passInputFocus = () => {
    rightEye.style.top = "60px";
 };
 
+const passInputBlur = () => {
+   leftEye.style.top = "75px";
+   rightEye.style.top = "75px";
+};
+
 userInput.addEventListener("focus", userInputFocus);
 userInput.addEventListener("input", userInputMove);
 userInput.addEventListener("blur", userInputBlur);
 passInput.addEventListener("focus", passInputFocus);
+passInput.addEventListener("blur", passInputBlur);
